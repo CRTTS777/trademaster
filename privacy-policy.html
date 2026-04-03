@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Trade Master</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6; color: #333;
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+            min-height: 100vh; padding: 20px;
+        }
+        .container {
+            max-width: 800px; margin: 0 auto; background: white;
+            border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,0.3); overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #0f2027 0%, #2c5364 100%);
+            color: white; padding: 40px; text-align: center;
+        }
+        .header h1 { font-size: 2em; margin-bottom: 10px; }
+        .header p { opacity: 0.8; font-size: 0.95em; }
+        .content { padding: 40px; }
+        .lang-switch { text-align: center; margin-bottom: 30px; }
+        .lang-switch button {
+            padding: 10px 24px; margin: 0 5px; border: 2px solid #2c5364;
+            background: white; color: #2c5364; border-radius: 25px;
+            cursor: pointer; font-size: 14px; transition: all 0.3s;
+        }
+        .lang-switch button.active, .lang-switch button:hover {
+            background: #2c5364; color: white;
+        }
+        h2 { color: #0f2027; margin: 30px 0 15px 0; padding-bottom: 10px; border-bottom: 2px solid #eee; }
+        h2:first-of-type { margin-top: 0; }
+        p, li { margin-bottom: 12px; color: #555; }
+        ul { padding-left: 25px; }
+        .highlight {
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            padding: 20px; border-radius: 10px; margin: 20px 0; border-left: 4px solid #4caf50;
+        }
+        .highlight strong { color: #2e7d32; }
+        .footer { text-align: center; padding: 30px; background: #f5f5f5; color: #888; font-size: 0.9em; }
+        .section { display: none; }
+        .section.active { display: block; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Trade Master</h1>
+            <p>Privacy Policy</p>
+        </div>
+
+        <div class="content">
+            <div class="lang-switch">
+                <button id="btn-en" class="active" onclick="showLang('en')">English</button>
+                <button id="btn-zh" onclick="showLang('zh')">简体中文</button>
+            </div>
+
+            <!-- English Version -->
+            <div id="section-en" class="section active">
+                <p><strong>Last Updated: April 2026</strong></p>
+
+                <div class="highlight">
+                    <strong>Key Point:</strong> Trade Master does NOT collect, store, or transmit any of your personal data. All your trade records are stored locally on your device only.
+                </div>
+
+                <h2>Data Collection</h2>
+                <p>Trade Master is designed with privacy as a core principle. We do not collect any personal information, including:</p>
+                <ul>
+                    <li>No account registration required</li>
+                    <li>No email addresses collected</li>
+                    <li>No usage analytics or tracking</li>
+                    <li>No crash reports sent to external servers</li>
+                    <li>No advertising identifiers</li>
+                </ul>
+
+                <h2>Data Storage</h2>
+                <p>All your data is stored exclusively on your device:</p>
+                <ul>
+                    <li>Trade records are stored in local storage (UserDefaults)</li>
+                    <li>Review images are saved in the app's local Documents directory</li>
+                    <li>No cloud synchronization</li>
+                    <li>No data ever leaves your device unless you explicitly export it</li>
+                </ul>
+
+                <h2>Data Export</h2>
+                <p>When you use the export feature:</p>
+                <ul>
+                    <li>Exported data is in standard JSON format</li>
+                    <li>The export file never touches our servers</li>
+                    <li>You have full control over where the file is saved or shared</li>
+                </ul>
+
+                <h2>Third-Party Services</h2>
+                <p>Trade Master does not integrate with any third-party services, analytics platforms, or advertising networks. The app works completely offline.</p>
+
+                <h2>Children's Privacy</h2>
+                <p>Our app does not collect any personal information from anyone, including children under 13 years of age.</p>
+
+                <h2>Changes to This Policy</h2>
+                <p>We may update this privacy policy from time to time. Any changes will be reflected on this page with an updated revision date.</p>
+
+                <h2>Contact Us</h2>
+                <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+                <p><strong>Email: nicholasldm@126.com</strong></p>
+            </div>
+
+            <!-- Chinese Version -->
+            <div id="section-zh" class="section">
+                <p><strong>最后更新：2026年4月</strong></p>
+
+                <div class="highlight">
+                    <strong>核心要点：</strong>Trade Master（交易日记）不会收集、存储或传输您的任何个人数据。您的所有交易记录仅存储在您的设备本地。
+                </div>
+
+                <h2>数据收集</h2>
+                <p>Trade Master 以隐私为核心设计原则。我们不收集任何个人信息，包括：</p>
+                <ul>
+                    <li>无需注册账号</li>
+                    <li>不收集电子邮件地址</li>
+                    <li>无使用分析或追踪</li>
+                    <li>不向外部服务器发送崩溃报告</li>
+                    <li>无广告标识符</li>
+                </ul>
+
+                <h2>数据存储</h2>
+                <p>您的所有数据仅存储在您的设备上：</p>
+                <ul>
+                    <li>交易记录存储在本地存储中（UserDefaults）</li>
+                    <li>复盘图片保存在应用的本地文档目录中</li>
+                    <li>无云同步</li>
+                    <li>除非您主动导出，否则数据永远不会离开您的设备</li>
+                </ul>
+
+                <h2>数据导出</h2>
+                <p>当您使用导出功能时：</p>
+                <ul>
+                    <li>导出的数据为标准 JSON 格式</li>
+                    <li>导出文件不会经过我们的服务器</li>
+                    <li>您完全控制文件的保存或分享位置</li>
+                </ul>
+
+                <h2>第三方服务</h2>
+                <p>Trade Master 不与任何第三方服务、分析平台或广告网络集成。应用完全离线运行。</p>
+
+                <h2>儿童隐私</h2>
+                <p>我们的应用不收集任何人的个人信息，包括 13 岁以下的儿童。</p>
+
+                <h2>政策变更</h2>
+                <p>我们可能会不时更新本隐私政策。任何更改都将在此页面上反映，并更新修订日期。</p>
+
+                <h2>联系我们</h2>
+                <p>如果您对本隐私政策有任何疑问，请通过以下方式联系我们：</p>
+                <p><strong>邮箱：nicholasldm@126.com</strong></p>
+            </div>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 Trade Master. All rights reserved.
+        </div>
+    </div>
+
+    <script>
+        function showLang(lang) {
+            document.getElementById('section-en').classList.remove('active');
+            document.getElementById('section-zh').classList.remove('active');
+            document.getElementById('btn-en').classList.remove('active');
+            document.getElementById('btn-zh').classList.remove('active');
+            document.getElementById('section-' + lang).classList.add('active');
+            document.getElementById('btn-' + lang).classList.add('active');
+        }
+    </script>
+</body>
+</html>

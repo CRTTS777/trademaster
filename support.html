@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Trade Master</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6; color: #333;
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+            min-height: 100vh; padding: 20px;
+        }
+        .container {
+            max-width: 800px; margin: 0 auto; background: white;
+            border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,0.3); overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #0f2027 0%, #2c5364 100%);
+            color: white; padding: 40px; text-align: center;
+        }
+        .header h1 { font-size: 2em; margin-bottom: 10px; }
+        .header p { opacity: 0.8; font-size: 0.95em; }
+        .content { padding: 40px; }
+        .lang-switch { text-align: center; margin-bottom: 30px; }
+        .lang-switch button {
+            padding: 10px 24px; margin: 0 5px; border: 2px solid #2c5364;
+            background: white; color: #2c5364; border-radius: 25px;
+            cursor: pointer; font-size: 14px; transition: all 0.3s;
+        }
+        .lang-switch button.active, .lang-switch button:hover {
+            background: #2c5364; color: white;
+        }
+        h2 { color: #0f2027; margin: 30px 0 15px 0; padding-bottom: 10px; border-bottom: 2px solid #eee; }
+        h2:first-of-type { margin-top: 0; }
+        p, li { margin-bottom: 12px; color: #555; }
+        ul { padding-left: 25px; }
+        .contact-card {
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            padding: 25px; border-radius: 12px; margin: 20px 0;
+            border-left: 4px solid #2196f3; text-align: center;
+        }
+        .contact-card .email {
+            font-size: 1.3em; color: #1565c0; font-weight: bold; text-decoration: none;
+        }
+        .contact-card .email:hover { text-decoration: underline; }
+        .faq-item {
+            background: #f8f9fa; padding: 20px; border-radius: 10px; margin: 15px 0;
+        }
+        .faq-item h3 { color: #2c5364; margin-bottom: 10px; font-size: 1.1em; }
+        .faq-item p { margin-bottom: 0; }
+        .footer { text-align: center; padding: 30px; background: #f5f5f5; color: #888; font-size: 0.9em; }
+        .section { display: none; }
+        .section.active { display: block; }
+        .nav-links {
+            text-align: center; margin-top: 20px; padding-top: 20px; border-top: 1px solid #eee;
+        }
+        .nav-links a { color: #2c5364; text-decoration: none; margin: 0 15px; }
+        .nav-links a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Trade Master</h1>
+            <p>Support Center</p>
+        </div>
+
+        <div class="content">
+            <div class="lang-switch">
+                <button id="btn-en" class="active" onclick="showLang('en')">English</button>
+                <button id="btn-zh" onclick="showLang('zh')">简体中文</button>
+            </div>
+
+            <!-- English Version -->
+            <div id="section-en" class="section active">
+                <h2>Contact Us</h2>
+                <p>If you have any questions, suggestions, or need help with Trade Master, please feel free to contact us:</p>
+
+                <div class="contact-card">
+                    <p>Email us at:</p>
+                    <a href="mailto:nicholasldm@126.com" class="email">nicholasldm@126.com</a>
+                    <p style="margin-top: 15px; color: #666; font-size: 0.9em;">We typically respond within 24-48 hours</p>
+                </div>
+
+                <h2>Frequently Asked Questions</h2>
+
+                <div class="faq-item">
+                    <h3>Q: Where is my data stored?</h3>
+                    <p>All your trade records and review images are stored locally on your device. No data is uploaded to any server. Your data is 100% private.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: How do I back up my data?</h3>
+                    <p>Go to Settings and tap "Export Data". Your trade records will be exported as a JSON file that you can copy and save anywhere you like.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: How do I transfer data to a new phone?</h3>
+                    <p>Export your data on the old device, then import it on your new device using the "Import Data" feature in Settings. You can also use iPhone's built-in migration during setup.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: Can I track multiple asset types?</h3>
+                    <p>Yes. Trade Master supports any trading symbol you enter - cryptocurrencies (BTC/USDT), stocks, forex pairs, futures, and more. Just type the symbol when recording a trade.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: What does the "Review" feature do?</h3>
+                    <p>After closing a trade, you can review it by adding execution tags (e.g. "Followed Plan", "Impulse Trade"), emotion tags (e.g. "Calm", "FOMO"), screenshots, and notes. This helps you learn from past trades and improve your strategy.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: How do I switch the app language?</h3>
+                    <p>Go to Settings. The language option is at the top of the page. You can switch between Chinese and English at any time.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: Will you add more features in the future?</h3>
+                    <p>Yes! We are continuously improving Trade Master. If you have feature requests, please email us. We read every message.</p>
+                </div>
+
+                <div class="nav-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                </div>
+            </div>
+
+            <!-- Chinese Version -->
+            <div id="section-zh" class="section">
+                <h2>联系我们</h2>
+                <p>如果您有任何问题、建议或需要帮助，请随时联系我们：</p>
+
+                <div class="contact-card">
+                    <p>发送邮件至：</p>
+                    <a href="mailto:nicholasldm@126.com" class="email">nicholasldm@126.com</a>
+                    <p style="margin-top: 15px; color: #666; font-size: 0.9em;">我们通常在 24-48 小时内回复</p>
+                </div>
+
+                <h2>常见问题</h2>
+
+                <div class="faq-item">
+                    <h3>Q: 我的数据存储在哪里？</h3>
+                    <p>您的所有交易记录和复盘图片都存储在您的设备本地，不会上传到任何服务器。您的数据是 100% 私密的。</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: 如何备份我的数据？</h3>
+                    <p>进入"设置"，点击"导出数据"。您的交易记录将以 JSON 格式导出，您可以复制并保存到任何地方。</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: 如何将数据转移到新手机？</h3>
+                    <p>在旧设备上导出数据，然后在新设备上使用"设置"中的"导入数据"功能导入。您也可以在设置新 iPhone 时使用系统自带的迁移功能。</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: 可以记录多种资产类型吗？</h3>
+                    <p>可以。Trade Master 支持您输入任何交易品种 - 加密货币（BTC/USDT）、股票、外汇、期货等。录入交易时直接输入品种代码即可。</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: "复盘"功能是做什么的？</h3>
+                    <p>在平仓后，您可以为交易添加执行情况标签（如"按计划执行"、"冲动交易"）、情绪标签（如"冷静"、"FOMO"）、截图和笔记。这有助于您从过去的交易中学习，提升交易策略。</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: 如何切换应用语言？</h3>
+                    <p>进入"设置"页面，语言选项在页面顶部，可以随时在中文和英文之间切换。</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: 以后会添加更多功能吗？</h3>
+                    <p>会的！我们在持续改进 Trade Master。如果您有功能建议，请发邮件给我们，我们会认真阅读每一封邮件。</p>
+                </div>
+
+                <div class="nav-links">
+                    <a href="privacy-policy.html">隐私政策</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 Trade Master. All rights reserved.
+        </div>
+    </div>
+
+    <script>
+        function showLang(lang) {
+            document.getElementById('section-en').classList.remove('active');
+            document.getElementById('section-zh').classList.remove('active');
+            document.getElementById('btn-en').classList.remove('active');
+            document.getElementById('btn-zh').classList.remove('active');
+            document.getElementById('section-' + lang).classList.add('active');
+            document.getElementById('btn-' + lang).classList.add('active');
+        }
+    </script>
+</body>
+</html>
